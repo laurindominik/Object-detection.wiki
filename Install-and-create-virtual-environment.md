@@ -1,4 +1,5 @@
-..\DL Zublin\TFODCourse>virtualenv venv1            #install virtual environment
+#install virtual environment
+..\DL Zublin\TFODCourse>virtualenv venv1            
 
-
- ..\DL Zublin\TFODCourse>venv1\Scripts\activate     #activate virtenv
+#activate virtenv
+ ..\DL Zublin\TFODCourse>venv1\Scripts\activate     
